@@ -1,1 +1,3 @@
-# projeto-agrinho
+# Projeto agrinho
+
+Projeto desenvolvido para o concurso agrinho
